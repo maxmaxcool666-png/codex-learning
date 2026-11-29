@@ -147,7 +147,7 @@ git ls-files assets/certificates/
 網址用途明確區分如下，課程專題不是正式商業產品或營運平台：
 
 - 個人 Portfolio：[線上作品集](https://maxmaxcool666-png.github.io/codex-learning/)
-- 綠遊智行期中課程專題：[期中網站](https://maxmaxcool666-png.github.io/HW1/)
+- 綠遊智行期中課程專題：[期中網站](https://maxmaxcool666-png.github.io/Website-Design-and-Management-Course---Static-Webpage-Assignment-HW-1/)
 - 綠遊智行期末 Joomla 課程專題：[期末網站](https://greentravel.rf.gd/)
 
 ## 相關課程作品
@@ -156,7 +156,7 @@ git ls-files assets/certificates/
 
 網站設計與管理課程專題，使用 HTML、CSS 製作，介紹低碳旅遊與永續出行概念，已透過 GitHub Pages 公開部署。
 
-[查看期中網站](https://maxmaxcool666-png.github.io/HW1/)
+[查看期中網站](https://maxmaxcool666-png.github.io/Website-Design-and-Management-Course---Static-Webpage-Assignment-HW-1/)
 
 ### 綠遊智行－低碳智慧出行網站（期末延伸專題）
 
